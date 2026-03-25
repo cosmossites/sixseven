@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deus Abençoe .zip</title>
+  <meta name="description" content="Site de meme com aura, brainrot calibrado e interface bonita demais para a própria ideia." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+  <div class="background-orbs orb-1"></div>
+  <div class="background-orbs orb-2"></div>
+  <div class="background-grid"></div>
+  <div class="floating-text-layer" id="floatingTextLayer"></div>
+  <div class="toast-stack" id="toastStack"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio">
+      <span class="brand-dot"></span>
+      Deus Abençoe <strong>.zip</strong>
+    </a>
+    <nav class="nav">
+      <a href="#laboratorio">Laboratório</a>
+      <a href="#painel">Painel</a>
+      <a href="#museu">Lore</a>
+      <button id="executiveToggle" class="chip-button" type="button">Modo disfarce</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-copy glass-card reveal">
+        <span class="eyebrow">PATCH 2026 • aura alta • brainrot estável</span>
+        <h1>
+          O meme agora tem <span>aura</span>,
+          brainrot controlado e cara de produto caro.
+        </h1>
+        
+        <div class="hero-actions">
+          <a class="primary-button" href="#laboratorio">Abrir laboratório</a>
+          <button class="secondary-button" id="rainBlessings" type="button">Spawnar caos</button>
+        </div>
+
+        <div class="mini-stats">
+          <article>
+            <strong>+999</strong>
+            <span>aura líquida</span>
+          </article>
+          <article>
+            <strong id="chaosValue">73%</strong>
+            <span>nível de brainrot</span>
+          </article>
+          <article>
+            <strong>W</strong>
+            <span>no chat</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="meme-frame glass-card">
+          <div class="frame-badge">MEME BUILD 2026</div>
+          <img src="1770180954712.jpg" alt="Meme Deus abençoe" class="main-meme" />
+          <div class="radar-ring ring-1"></div>
+          <div class="radar-ring ring-2"></div>
+          <div class="floating-tag tag-a">+1000 aura</div>
+          <div class="floating-tag tag-b">6-7 certified</div>
+          <div class="scan-line"></div>
+        </div>
+
+        <div class="side-panel glass-card">
+          <h3>Leitura instantânea</h3>
+          <p id="diagnosticText">Aura alta detectada. Risco moderado de sigma sem contexto.</p>
+          <div class="bar-wrap">
+            <span>Índice de presença inexplicável</span>
+            <div class="bar"><div id="sanctityBar"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container reveal">
+      <div class="section-heading">
+        <span class="eyebrow">RECURSOS ABSURDAMENTE EXTRAS</span>
+        <h2>Coisas que esse site agora faz</h2>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card glass-card">
+          <div class="feature-icon">✦</div>
+          <h3>Modo disfarce</h3>
+          <p>Com um clique, a zoeira veste roupa de plataforma séria e tenta fingir que virou startup.</p>
+        </article>
+        <article class="feature-card glass-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Painel de aura</h3>
+          <p>Sliders geram um diagnóstico em tempo real como se alguém realmente precisasse medir sigma.</p>
+        </article>
+        <article class="feature-card glass-card">
+          <div class="feature-icon">☁</div>
+          <h3>Spawn de brainrot</h3>
+          <p>A tela solta frases flutuando porque limitar a insanidade nesta altura já seria covardia.</p>
+        </article>
+        <article class="feature-card glass-card">
+          <div class="feature-icon">👁</div>
+          <h3>Código secreto</h3>
+          <p>Existe um comando escondido. Quem descobrir desbloqueia o modo mais desnecessário do projeto.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="lab container reveal" id="laboratorio">
+      <div class="section-heading">
+        <span class="eyebrow">LABORATÓRIO DO BRAINROT</span>
+        <h2>Ferramentas que ninguém pediu, mas combinam</h2>
+      </div>
+
+      <div class="lab-grid">
+        <article class="glass-card generator-card">
+          <div class="card-topline">
+            <span class="status-dot"></span>
+            Sistema online
+          </div>
+          <h3>Gerador de legenda</h3>
+          <p>Clique e receba uma frase com cara de print, comentário ou caos de grupo.</p>
+          <div class="output" id="blessingOutput">Clica aí e deixa o algoritmo cozinhar.</div>
+          <div class="button-row">
+            <button class="primary-button" id="generateBlessing" type="button">Gerar frase</button>
+            <button class="secondary-button" id="copyBlessing" type="button">Copiar</button>
+          </div>
+        </article>
+
+        <article class="glass-card detector-card">
+          <h3>Leitor de aura</h3>
+          <p>Arrasta o medidor e vê o quanto sua energia já entrou em aura farming.</p>
+          <label for="vibeRange">Nível de aura</label>
+          <input type="range" min="0" max="100" value="64" id="vibeRange" />
+          <div class="detector-result" id="vibeResult">64% — tá entrando em aura farming, mas ainda com dignidade.</div>
+          <div class="meter-shell">
+            <div class="meter-fill" id="vibeMeter"></div>
+          </div>
+        </article>
+
+        <article class="glass-card sealed-card">
+          <h3>Botão amaldiçoado</h3>
+          <p>Você sabe que vai apertar.</p>
+          <button class="danger-button" id="forbiddenButton" type="button">67</button>
+          <small>Status atual: reprovado por excesso de brainrot.</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="dashboard container reveal" id="painel">
+      <div class="section-heading">
+        <span class="eyebrow">PAINEL DE AURA</span>
+        <h2>Um dashboard completamente desnecessário para um meme</h2>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="glass-card control-card">
+          <h3>Calibração da entidade</h3>
+
+          <label for="humorSlider">Aura</label>
+          <input type="range" min="0" max="100" value="88" id="humorSlider" />
+
+          <label for="chaosSlider">Brainrot</label>
+          <input type="range" min="0" max="100" value="73" id="chaosSlider" />
+
+          <label for="dramaticSlider">Sigma</label>
+          <input type="range" min="0" max="100" value="91" id="dramaticSlider" />
+
+          <button class="primary-button full-width" id="runRitual" type="button">Rodar leitura</button>
+        </article>
+
+        <article class="glass-card report-card">
+          <div class="terminal-header">
+            <span></span><span></span><span></span>
+          </div>
+          <pre id="ritualReport">Aguardando leitura...
+Nenhum diagnóstico sigma emitido ainda.</pre>
+        </article>
+
+        <article class="glass-card chart-card">
+          <h3>Mapa de influência</h3>
+          <div class="fake-chart">
+            <div class="fake-bar" style="--h: 86%"><span>Aura</span></div>
+            <div class="fake-bar" style="--h: 71%"><span>Sigma</span></div>
+            <div class="fake-bar" style="--h: 97%"><span>Brainrot</span></div>
+            <div class="fake-bar" style="--h: 64%"><span>W chat</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="museum container reveal" id="museu">
+      <div class="section-heading">
+        <span class="eyebrow">LORE DO MEME</span>
+       
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container glass-card reveal">
+    <div>
+      <strong>Deus Abençoe .zip</strong>
+      <p>Interface não oficialmente aprovada pela internet moderna.</p>
+    </div>
+    <div class="footer-side">
+      <span id="year"></span>
+      <button class="chip-button" id="surpriseToast" type="button">Pingar alerta</button>
+    </div>
+  </footer>
+
+  <div class="secret-overlay" id="secretOverlay" aria-hidden="true">
+    <div class="secret-card glass-card">
+      <span class="eyebrow">CÓDIGO SIGMA ACEITO</span>
+      <h2>Você desbloqueou o Protocolo SIGMA</h2>
+      <p>O site concluiu que você já está fundo demais no brainrot para voltar atrás.</p>
+      <button class="primary-button" id="closeSecret" type="button">Voltar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
